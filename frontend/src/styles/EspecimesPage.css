@@ -1,0 +1,84 @@
+.especimes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.especime-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.especime-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px 0 rgba(60, 179, 113, 0.2);
+}
+
+.especime-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.especime-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.especime-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.especime-subtitle {
+  color: var(--text-main);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.especime-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.especime-details p {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.especime-details span {
+  color: var(--text-main);
+}
+
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 1rem;
+}
+
+.card-actions a {
+  flex: 1;
+}
+
+.card-actions button {
+  width: 100%;
+  padding: 0.6em 1em;
+}
+
+.btn-delete {
+  flex: 0;
+}
